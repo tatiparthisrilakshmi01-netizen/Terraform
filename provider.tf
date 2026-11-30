@@ -8,5 +8,5 @@ terraform {
 }
 
 provider "aws" {
-  region = "ap-southeast-2b"
+  region = "us-east-1"
 }
