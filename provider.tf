@@ -8,5 +8,5 @@ terraform {
 }
 
 provider "aws" {
-  region = "Sydney AZ"
+  region = "ap-southeast-2"
 }
